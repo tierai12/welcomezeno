@@ -1,0 +1,14 @@
+name: ZenoWelcome
+version: 1.0.0
+main: id.zeno.welcome.ZenoWelcome
+api-version: '26.2'
+author: Zeno
+description: AI voice welcome + icy lightning animation for Zeno SMP
+commands:
+  zenowelcome:
+    description: Reload or test the welcome effect
+    usage: /zenowelcome <reload|test new|test back>
+    permission: zenowelcome.admin
+permissions:
+  zenowelcome.admin:
+    default: op

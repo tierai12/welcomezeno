@@ -1,0 +1,21 @@
+# Resource pack that contains the AI voice files (see resourcepack/ folder).
+# Host the zip somewhere with a direct download link. Leave url empty to skip.
+resource-pack:
+  url: ""
+  sha1: ""          # sha1 of the zip (hex, 40 chars)
+  wait-seconds: 10  # max wait for the pack before playing the effect anyway
+
+# If no resource pack is used, effect starts this many ticks after joining
+start-delay-ticks: 40
+
+sounds:
+  new-player: "zeno:welcome_new"
+  returning-player: "zeno:welcome_back"
+
+messages:
+  new-title: "<gradient:#7fdbff:#e0f7ff>Welcome to Zeno SMP</gradient>"
+  new-subtitle: "<aqua>Enjoy the server!</aqua>"
+  back-title: "<gradient:#7fdbff:#e0f7ff>Welcome back</gradient>"
+  back-subtitle: "<aqua>to Zeno SMP</aqua>"
+  broadcast-new: "<aqua>❄ <white>{player}</white> joined Zeno SMP for the first time! Say hi!</aqua>"
+  broadcast-new-enabled: true

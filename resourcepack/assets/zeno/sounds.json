@@ -1,0 +1,4 @@
+{
+  "welcome_new":  { "sounds": [ { "name": "zeno:welcome_new",  "stream": true } ] },
+  "welcome_back": { "sounds": [ { "name": "zeno:welcome_back", "stream": true } ] }
+}

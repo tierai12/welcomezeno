@@ -1,0 +1,3 @@
+Put these two files here (mono, .ogg Vorbis):
+  welcome_new.ogg   -> "Welcome to Zeno SMP! Enjoy the server, and have fun!"
+  welcome_back.ogg  -> "Welcome back to Zeno SMP!"
